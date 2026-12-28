@@ -9,7 +9,7 @@ The objective was to analyze supply chain operations, monitor inventory performa
 The project involved analyzing large datasets, performing data cleaning and transformation, developing analytical reports, and creating interactive Power BI dashboards using SQL, Python, and Excel.
 
 ## Business Objectives
-
+ 
 - Analyze supply chain and inventory performance.
 - Monitor stock availability and inventory levels.
 - Identify stock-out trends and operational gaps.
